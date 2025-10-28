@@ -1,0 +1,155 @@
+.footer {
+  background: var(--deep);
+  color: #eee;
+  padding: 4rem 6rem 2rem;
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+
+.col {
+  flex: 1;
+  min-width: 200px;
+}
+
+.col h5 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: gold;
+}
+
+.col p {
+  color: #ccc;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.col ul li {
+  margin-bottom: 0.5rem;
+}
+
+.col a {
+  color: #eee;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.col a:hover {
+  color: goldenrod;
+}
+
+.social {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: 1.5rem;
+  list-style: none;
+}
+
+.icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #f4f4f4;
+  color: #000;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.icon svg {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s ease;
+}
+
+.icon:hover {
+  transform: translateY(-4px);
+}
+
+.icon:hover:nth-child(1) {
+  background: #1877f2;
+  color: white;
+}
+
+.icon:hover:nth-child(2) {
+  background: #1da1f2;
+  color: white;
+}
+
+.icon:hover:nth-child(3) {
+  background: radial-gradient(
+    circle at 30% 30%,
+    #fdf497,
+    #fd5949,
+    #d6249f,
+    #285aeb
+  );
+  color: white;
+}
+
+.contactList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contactList li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.bottomBar {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    padding: 3rem 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .footerContent {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .social {
+    justify-content: center;
+  }
+
+  .contactList li {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 2rem 1rem;
+  }
+
+  .bottomBar {
+    font-size: 0.8rem;
+  }
+}

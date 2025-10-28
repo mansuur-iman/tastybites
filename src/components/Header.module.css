@@ -1,0 +1,241 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6rem 6rem;
+  background: linear-gradient(145deg, #fff, #f9f6f3);
+}
+
+.intro {
+  max-width: 550px;
+}
+
+.intro h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3.2rem;
+  color: var(--deep);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: var(--accent);
+}
+
+.intro p {
+  color: #555;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+
+.btnGroup {
+  display: flex;
+  gap: 1.2rem;
+  margin-bottom: 2.5rem;
+  list-style: none;
+}
+
+.btnGroup li a {
+  text-decoration: none;
+}
+.btnPrimary {
+  background-color: var(--accent);
+  color: #fff;
+  padding: 0.9rem 2rem;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btnPrimary:hover {
+  background-color: #e0075a;
+  transform: translateY(-3px);
+}
+
+.btnSecondary {
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  background: transparent;
+  padding: 0.9rem 2rem;
+  border-radius: 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.btnSecondary::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 2rem;
+  height: 100%;
+  z-index: -1;
+  background-color: black;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+.btnSecondary:hover::after {
+  width: 100%;
+}
+
+.btnSecondary:hover {
+  color: #fff;
+  border: none;
+}
+
+.stats {
+  display: flex;
+  gap: 2.5rem;
+  margin-top: 1rem;
+}
+
+.stats div h3 {
+  font-size: 2rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.stats div p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.hero img {
+  width: 50%;
+  border-radius: 1.2rem;
+  animation: float 5s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/*  ABOUT  */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+  padding: 6rem 6rem;
+  background: #fff;
+}
+
+.aboutText {
+  flex: 1 1 400px;
+}
+
+.aboutText h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.8rem;
+  color: var(--deep);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.aboutText p {
+  color: #555;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin-bottom: 1.3rem;
+}
+
+.aboutExtras {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat h4 {
+  font-size: 2.4rem;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+  font-weight: 700;
+}
+
+.stat p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.aboutImg {
+  flex: 1 1 400px;
+  display: flex;
+  justify-content: center;
+}
+
+.aboutImg img {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  border-radius: 1.5rem;
+  transition: transform 0.4s ease;
+}
+
+.aboutImg img:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 3rem 2rem;
+  }
+
+  .hero img {
+    width: 70%;
+    margin-bottom: 2rem;
+  }
+
+  .intro {
+    max-width: 100%;
+  }
+  .btnGroup {
+    justify-content: center;
+  }
+  .stats {
+    justify-content: center;
+  }
+}
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column-reverse;
+    padding: 2rem 1.5rem;
+  }
+
+  .hero img {
+    width: 85%;
+  }
+}
+@media (max-width: 480px) {
+  .intro h1 {
+    font-size: 2rem;
+  }
+
+  .intro p {
+    font-size: 0.95rem;
+  }
+
+  .btnPrimary,
+  .btnSecondary {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
